@@ -3,6 +3,8 @@
 M.Sc. Intelligent Robotics student at Deggendorf Institute of Technology (Campus Cham), based in **Nuremberg, Germany**.
 I work on autonomous mobile robots (ROS 2, LiDAR, SLAM, path planning) and deep learning for computer vision.
 
+🌐 **Portfolio:** [melani-arakkal-lazar.github.io](https://melani-arakkal-lazar.github.io): projects, demo videos and CV download
+
 **Open to Werkstudent / internship positions** in robotics, automation and AI software in the Nuremberg, Fürth and Erlangen area (up to 20 h/week during lectures, full-time in semester breaks).
 
 ## Tech stack
@@ -23,7 +25,7 @@ I work on autonomous mobile robots (ROS 2, LiDAR, SLAM, path planning) and deep 
 | [Auto-Dimming Headlamps (CNN)](https://github.com/melani-arakkal-lazar/auto-dimming-headlamps-cnn) | TensorFlow CNN, 95.7% validation accuracy |
 
 ## Languages
-English (C2) · German (A2, improving)
+English (C2) · German (B1, in progress)
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/melani-arakkal-lazar)
+[Portfolio](https://melani-arakkal-lazar.github.io) · [LinkedIn](https://www.linkedin.com/in/melani-arakkal-lazar)

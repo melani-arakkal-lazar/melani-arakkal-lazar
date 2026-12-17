@@ -1,31 +1,29 @@
-# Hi, I'm Melani Arakkal Lazar
+<p align="center"><img src="assets/header.svg" alt="Hi, I'm Melani Arakkal Lazar" width="100%"></p>
 
-M.Sc. Intelligent Robotics student at Deggendorf Institute of Technology (Campus Cham), based in **Nuremberg, Germany**.
-I work on autonomous mobile robots (ROS 2, LiDAR, SLAM, path planning) and deep learning for computer vision.
+I'm an M.Sc. Intelligent Robotics student at Deggendorf Institute of Technology (Campus Cham), living in **Nuremberg**. I like robots that leave the simulator: my TurtleBot3 solved a real lab maze with LiDAR, SLAM and A*.
 
-🌐 **Portfolio:** [melani-arakkal-lazar.github.io](https://melani-arakkal-lazar.github.io): projects, demo videos and CV download
+🌐 **[melani-arakkal-lazar.github.io](https://melani-arakkal-lazar.github.io)** · demo videos, projects and CV  
+🤝 Open to **Werkstudent / internship** roles in robotics, automation and AI software around Nürnberg · Erlangen · Fürth
 
-**Open to Werkstudent / internship positions** in robotics, automation and AI software in the Nuremberg, Fürth and Erlangen area (up to 20 h/week during lectures, full-time in semester breaks).
+## 🛠️ Projects
+<sub>Click a card to open the project.</sub>
 
-## Tech stack
-- **Robotics:** ROS 2, multi-robot systems, TurtleBot3, Gazebo, LiDAR, Cartographer SLAM, A* path planning, PD control
-- **Computer vision & AI:** OpenCV, TensorFlow / Keras, CNN, U-Net
-- **Programming:** Python, C++, Linux, Git
-- **Embedded:** Raspberry Pi 5, Sense HAT, SSH
-- **Project tools:** Jira, Confluence, MS Project
+<p><a href="https://github.com/melani-arakkal-lazar/vision-based-maze-solving-ros2"><img src="https://raw.githubusercontent.com/melani-arakkal-lazar/vision-based-maze-solving-ros2/main/assets/banner.svg" width="49%" alt="vision-based-maze-solving-ros2"></a> <a href="https://github.com/melani-arakkal-lazar/multi-robot-v2v-slam-ros2"><img src="https://raw.githubusercontent.com/melani-arakkal-lazar/multi-robot-v2v-slam-ros2/main/assets/banner.svg" width="49%" alt="multi-robot-v2v-slam-ros2"></a></p>
+<p><a href="https://github.com/melani-arakkal-lazar/turtlebot-autorace"><img src="https://raw.githubusercontent.com/melani-arakkal-lazar/turtlebot-autorace/main/assets/banner.svg" width="49%" alt="turtlebot-autorace"></a> <a href="https://github.com/melani-arakkal-lazar/unet-pet-segmentation"><img src="https://raw.githubusercontent.com/melani-arakkal-lazar/unet-pet-segmentation/main/assets/banner.svg" width="49%" alt="unet-pet-segmentation"></a></p>
+<p><a href="https://github.com/melani-arakkal-lazar/auto-dimming-headlamps-cnn"><img src="https://raw.githubusercontent.com/melani-arakkal-lazar/auto-dimming-headlamps-cnn/main/assets/banner.svg" width="49%" alt="auto-dimming-headlamps-cnn"></a> <a href="https://github.com/melani-arakkal-lazar/raspberry-pi-sensor-interfacing"><img src="https://raw.githubusercontent.com/melani-arakkal-lazar/raspberry-pi-sensor-interfacing/main/assets/banner.svg" width="49%" alt="raspberry-pi-sensor-interfacing"></a></p>
 
-## Projects
-| Project | Topics |
+## 🧰 What I work with
+| | |
 |---|---|
-| [Vision-Based Maze Solving with AI Path Planning](https://github.com/melani-arakkal-lazar/vision-based-maze-solving-ros2) | ROS 2, LiDAR, Cartographer SLAM, A*, OpenCV. Planning in 0.04 s, 35× faster than grid A* |
-| [Multi-Robot V2V Convoy with SLAM](https://github.com/melani-arakkal-lazar/multi-robot-v2v-slam-ros2) | ROS 2 Jazzy, 3 TurtleBot3s, slam_toolbox, V2V pose sharing, leader-follower |
-| [TurtleBot AutoRace](https://github.com/melani-arakkal-lazar/turtlebot-autorace) | ROS, OpenCV, lane following, traffic-light detection |
-| [Pet Segmentation with U-Net](https://github.com/melani-arakkal-lazar/unet-pet-segmentation) | TensorFlow/Keras, semantic segmentation, IoU |
-| [Sensor Interfacing with Raspberry Pi 5](https://github.com/melani-arakkal-lazar/raspberry-pi-sensor-interfacing) | Python, embedded Linux, Sense HAT |
-| [Auto-Dimming Headlamps (CNN)](https://github.com/melani-arakkal-lazar/auto-dimming-headlamps-cnn) | TensorFlow CNN, 95.7% validation accuracy |
+| 🤖 **Robotics** | ROS 2 · TurtleBot3 · Gazebo · LiDAR · Cartographer / slam_toolbox · A* · multi-robot systems |
+| 🎛️ **Control** | PD · LQR · state observers · Arduino C++ |
+| 👁️ **Vision & AI** | OpenCV · TensorFlow / Keras · CNN · U-Net |
+| 💻 **Code** | Python · C++ · Linux · Git |
+| 🔌 **Embedded** | Raspberry Pi 5 · Sense HAT · SSH |
+| 📋 **Projects** | Jira · Confluence · MS Project |
 
-## Languages
+## 🌍 Languages
 English (C2) · German (B1, in progress)
 
-## Contact
+## 📫 Contact
 [Portfolio](https://melani-arakkal-lazar.github.io) · [LinkedIn](https://www.linkedin.com/in/melani-arakkal-lazar)

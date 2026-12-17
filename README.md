@@ -2,8 +2,8 @@
 
 I'm an M.Sc. Intelligent Robotics student at Deggendorf Institute of Technology (Campus Cham), living in **Nuremberg**. I like robots that leave the simulator: my TurtleBot3 solved a real lab maze with LiDAR, SLAM and A*.
 
-🌐 **[melani-arakkal-lazar.github.io](https://melani-arakkal-lazar.github.io)** · projects, demo videos, CV and a robot maze game  
-🤝 Open to **Werkstudent / internship** roles in robotics, automation and AI software around Nürnberg · Erlangen · Fürth
+🌐 **[melani-arakkal-lazar.github.io](https://melani-arakkal-lazar.github.io)** · projects, lab demo videos and an interactive LiDAR demo (English & Deutsch)  
+🤝 Open to **Werkstudent / internship** roles in robotics, automation, AI software and technical project management in **Nuremberg or Munich**
 
 ## 🛠️ Projects
 <sub>Click a card to open the project.</sub>

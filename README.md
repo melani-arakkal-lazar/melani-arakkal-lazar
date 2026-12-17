@@ -26,4 +26,4 @@ I'm an M.Sc. Intelligent Robotics student at Deggendorf Institute of Technology 
 English (C2) · German (B1, in progress)
 
 ## 📫 Contact
-[Portfolio](https://melani-arakkal-lazar.github.io) · [LinkedIn](https://www.linkedin.com/in/melani-arakkal-lazar)
+[Portfolio](https://melani-arakkal-lazar.github.io) · [LinkedIn](https://www.linkedin.com/in/melani-arakkal-lazar) · [Email](mailto:melaniarakkallazar1624@gmail.com)
